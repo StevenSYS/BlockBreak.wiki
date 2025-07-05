@@ -6,6 +6,7 @@ Colors:
 | Yellow | Basis      |
 | Purple | Shared     |
 | Cyan   | Incomplete |
+| Green  | Idea       |
 | Red    | Inefficient  |
 | Gray   | Complete   |
 
@@ -17,18 +18,18 @@ Arrows:
 
 # Ports
 
-![ports](https://github.com/user-attachments/assets/b9ac3283-8c14-4fd4-9459-6557bb22e297)
+![ports](https://github.com/user-attachments/assets/6970d1eb-9ea8-4a94-867c-8f9cdb4e6b6a)
 
 # BlockBreakC - Implementations
 
-![cImpls](https://github.com/user-attachments/assets/4c6264f8-5107-411f-9ab0-7dcd3c4cbf0f)
+![cImpls](https://github.com/user-attachments/assets/41263f37-3716-47fb-9947-c3ce6aba0263)
 
 # BlockBreakC - High Score Saving Implementations
 
-![cHSSImpl](https://github.com/user-attachments/assets/f28526bd-a20b-4786-9f84-6fcb4bedc014)
+![cHSSImpls](https://github.com/user-attachments/assets/edbfaafa-6b35-45b7-9b13-4dbe61c17e96)
 
 # BlockBreakC - Screenshot Implementations
 
-![cSImpls](https://github.com/user-attachments/assets/b5c00fa4-2041-446d-8622-5388bed06ab2)
+![cSImpls](https://github.com/user-attachments/assets/1c30f135-322c-4194-9e9c-03699d7878d6)
 
 Graphs made with Graphviz

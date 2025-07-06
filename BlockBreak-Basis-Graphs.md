@@ -6,7 +6,7 @@ Colors:
 | Yellow | Basis      |
 | Purple | Shared     |
 | Cyan   | Incomplete |
-| Green  | Idea       |
+| Green  | Open Issue |
 | Red    | Inefficient  |
 | Gray   | Complete   |
 

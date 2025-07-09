@@ -13,7 +13,7 @@ Colors:
 Arrows:
 | Legend | Meaning                   |
 | ------ | ------------------------- |
-| Solid  | Base                      |
+| Solid  | Direct (e.g. C -> C)      |
 | Dotted | Not Direct (e.g. C -> JS) |
 
 # Ports

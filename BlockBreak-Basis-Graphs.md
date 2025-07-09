@@ -20,16 +20,16 @@ Arrows:
 
 [[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/ports.svg]]
 
-# BlockBreakC - Implementations
+# Implementations
 
-[[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/cImpls.svg]]
+[[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/impls.svg]]
 
-# BlockBreakC - High Score Saving Implementations
+# High Score Saving Implementations
 
-[[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/cHSSImpls.svg]]
+[[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/hssImpls.svg]]
 
-# BlockBreakC - Screenshot Implementations
+# Screenshot Implementations
 
-[[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/cSImpls.svg]]
+[[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/sImpls.svg]]
 
 Graphs made with Graphviz

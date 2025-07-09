@@ -11,10 +11,10 @@ Colors:
 | Gray   | Complete   |
 
 Arrows:
-| Legend | Meaning                   |
-| ------ | ------------------------- |
-| Solid  | Direct (e.g. C -> C)      |
-| Dotted | Not Direct (e.g. C -> JS) |
+| Legend | Meaning                                    |
+| ------ | ------------------------------------------ |
+| Solid  | Direct (e.g. C -> C)                       |
+| Dotted | Indirect/Manually Converted (e.g. C -> JS) |
 
 # Ports
 

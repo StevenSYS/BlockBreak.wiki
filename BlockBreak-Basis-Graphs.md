@@ -32,4 +32,4 @@ Arrows:
 
 [[https://raw.githubusercontent.com/StevenSYS/BlockBreak/refs/heads/basis-graphs/SVG/sImpls.svg]]
 
-Graphs made with Graphviz
+Graphs rendered with Graphviz

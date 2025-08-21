@@ -1,14 +1,14 @@
 # Legends
 
 Colors:
-| Legend | Meaning    |
-| ------ | ---------- |
-| Yellow | Basis      |
-| Purple | Shared     |
-| Cyan   | Incomplete |
-| Green  | Open Issue |
-| Red    | Inefficient  |
-| Gray   | Complete   |
+| Legend | Meaning              |
+| ------ | -------------------- |
+| Yellow | Basis                |
+| Purple | Shared               |
+| Cyan   | Incomplete           |
+| Green  | Open Issue           |
+| Red    | Not Being Maintained |
+| Gray   | Complete             |
 
 Arrows:
 | Legend | Meaning                                    |
